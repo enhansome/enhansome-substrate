@@ -201,7 +201,7 @@
             "open_issues": 620,
             "owner": "paritytech",
             "repo": "substrate",
-            "stars": 8371,
+            "stars": 8370,
             "topics": [
               "blockchain",
               "client",
@@ -400,7 +400,7 @@
             "open_issues": 203,
             "owner": "paritytech",
             "repo": "cumulus",
-            "stars": 608,
+            "stars": 607,
             "topics": []
           },
           "first_seen": "2026-08-28T15:35:19.229Z"
@@ -445,7 +445,7 @@
             "language": "TypeScript",
             "license": "Apache-2.0",
             "last_commit": "2026-10-01T17:19:41Z",
-            "open_issues": 47,
+            "open_issues": 42,
             "owner": "polkadot-js",
             "repo": "api",
             "stars": 1118,
@@ -727,8 +727,8 @@
             "id": 343226536,
             "language": "Rust",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-27T16:35:05Z",
-            "open_issues": 44,
+            "last_commit": "2026-11-28T15:20:27Z",
+            "open_issues": 50,
             "owner": "virto-network",
             "repo": "virto-sdk",
             "stars": 24,
@@ -1003,7 +1003,7 @@
             "language": "TypeScript",
             "license": "Apache-2.0",
             "last_commit": "2026-09-23T18:44:52Z",
-            "open_issues": 56,
+            "open_issues": 55,
             "owner": "polkadot-js",
             "repo": "extension",
             "stars": 1022,
@@ -2295,7 +2295,7 @@
             "open_issues": 33,
             "owner": "splix",
             "repo": "polkaj",
-            "stars": 64,
+            "stars": 63,
             "topics": [
               "java",
               "polkadot"
@@ -2465,7 +2465,7 @@
                 "language": "TypeScript",
                 "license": "Apache-2.0",
                 "last_commit": "2026-10-01T17:19:41Z",
-                "open_issues": 47,
+                "open_issues": 42,
                 "owner": "polkadot-js",
                 "repo": "api",
                 "stars": 1118,
@@ -2530,7 +2530,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T12:10:31.661Z",
+    "last_updated": "2026-11-29T12:23:46.137Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome projects and resources related to the Substrate blockchain development framework.",
@@ -2542,7 +2542,7 @@
       "open_issues": 20,
       "owner": "polkadot-developers",
       "repo": "awesome-substrate",
-      "stars": 776,
+      "stars": 775,
       "topics": [
         "awesome",
         "awesome-list",
