@@ -87,7 +87,7 @@ maintained by [Parity Technologies](https://www.parity.io/). Source code availab
 
 ## Templates
 
-* [Frontier](https://github.com/paritytech/frontier/tree/master/template) ⭐ 612 | 🐛 145 | 🌐 Rust | 📅 2026-10-12 - Fronter enabled EVM and Ethereum RPC compatible Substrate node, ready for hacking.
+* [Frontier](https://github.com/paritytech/frontier/tree/master/template) ⭐ 612 | 🐛 132 | 🌐 Rust | 📅 2026-12-02 - Fronter enabled EVM and Ethereum RPC compatible Substrate node, ready for hacking.
 * [Front-End](https://github.com/substrate-developer-hub/substrate-front-end-template) ⚠️ Archived - Polkadot-JS API and [React](https://reactjs.org/) app to build front-ends for Substrate-based chains.
 * [`substrate-stencil`](https://github.com/kaichaosun/substrate-stencil) ⭐ 74 | 🐛 0 | 🌐 Rust | 📅 2023-06-07 - A template for a Substrate node that includes staking and governance capabilities.
 * [polkadot-js-api-ts-template](https://github.com/kianenigma/polkadot-js-api-ts-template) ⭐ 17 | 🐛 2 | 🌐 TypeScript | 📅 2024-06-10 - A template project to kickstart hacking on top of `@polkadot/api`.
@@ -100,7 +100,7 @@ maintained by [Parity Technologies](https://www.parity.io/). Source code availab
 ## FRAME Pallets
 
 * [Official in Substrate](https://github.com/paritytech/substrate/tree/master/frame) ⚠️ Archived - Large collection, Parity maintained.
-* [Open Runtime Module Library (ORML)](https://github.com/open-web3-stack/open-runtime-module-library) ⭐ 466 | 🐛 59 | 🌐 Rust | 📅 2026-03-17 - Community maintained collection of Substrate runtime modules.
+* [Open Runtime Module Library (ORML)](https://github.com/open-web3-stack/open-runtime-module-library) ⭐ 465 | 🐛 59 | 🌐 Rust | 📅 2026-03-17 - Community maintained collection of Substrate runtime modules.
 * [Chainlink Feed Pallet](https://github.com/smartcontractkit/chainlink-polkadot) ⚠️ Archived - Chainlink feed token interface.
 * [RMRK Pallets](https://github.com/rmrk-team/rmrk-substrate) ⭐ 72 | 🐛 20 | 🌐 TypeScript | 📅 2023-10-06 - Nested, conditional & Multi-resourced NFTs.
 * [Sunshine Identity](https://github.com/sunshine-protocol/sunshine-keybase/tree/master/identity/pallet) ⚠️ Archived - Keybase-inspired identity management.
@@ -110,7 +110,7 @@ maintained by [Parity Technologies](https://www.parity.io/). Source code availab
 ## Framework Extensions
 
 * [ink!](https://github.com/paritytech/ink) ⭐ 1,452 | 🐛 174 | 🌐 Rust | 📅 2026-11-06 - Rust smart contract language for Substrate chains.
-* [Frontier](https://github.com/paritytech/frontier) ⭐ 612 | 🐛 145 | 🌐 Rust | 📅 2026-10-12 - End-to-end Ethereum emulation for Substrate chains.
+* [Frontier](https://github.com/paritytech/frontier) ⭐ 612 | 🐛 132 | 🌐 Rust | 📅 2026-12-02 - End-to-end Ethereum emulation for Substrate chains.
 * [Cumulus](https://github.com/paritytech/cumulus) ⚠️ Archived - A set of tools for writing Substrate-based Polkadot parachains.
 * [Bridges](https://github.com/paritytech/parity-bridges-common) ⭐ 280 | 🐛 72 | 🌐 Rust | 📅 2026-11-30 - A collection of tools for cross-chain communication.
 * [FRAME](https://docs.substrate.io/v3/runtime/frame/) - A system for building Substrate runtimes.
@@ -129,7 +129,7 @@ maintained by [Parity Technologies](https://www.parity.io/). Source code availab
 * [.Net API](https://github.com/usetech-llc/polkadot_api_dotnet) ⭐ 34 | 🐛 12 | 🌐 C# | 📅 2022-12-08 - Maintained by [Usetech](https://usetech.com/blockchain/).
 * [Subsocial JS SDK](https://github.com/dappforce/subsocial-js) ⭐ 28 | 🐛 7 | 🌐 TypeScript | 📅 2024-08-31 - A JS SDK for developers to build web3 social apps on top of Subsocial.
 * [.NET Substrate API](https://github.com/ajuna-network/Ajuna.NetApi) ⭐ 26 | 🐛 6 | 🌐 C# | 📅 2025-06-09 - Used in [nuget](https://www.nuget.org/packages/Ajuna.NetApi/), and [Unity Example](https://github.com/ajuna-network/SubstrateNET/tree/master/SubstrateNET.UnityDemo) ⭐ 3 | 🐛 0 | 🌐 C# | 📅 2022-11-21; Maintained by [Ajuna Network](https://ajuna.io/).
-* [`sube`](https://github.com/virto-network/sube) ⭐ 24 | 🐛 45 | 🌐 Rust | 📅 2026-12-01 - Lightweight Rust client library and CLI with support for type information.
+* [`sube`](https://github.com/virto-network/sube) ⭐ 24 | 🐛 43 | 🌐 Rust | 📅 2026-12-02 - Lightweight Rust client library and CLI with support for type information.
 * [C++ API](https://github.com/usetech-llc/polkadot_api_cpp) ⭐ 18 | 🐛 12 | 🌐 C++ | 📅 2023-09-04 - Maintained by Usetech.
 * [Kotlin Client](https://github.com/NodleCode/substrate-client-kotlin) ⭐ 18 | 🐛 7 | 🌐 Kotlin | 📅 2021-09-10 - Maintained by [Nodle.io](https://github.com/NodleCode).
 * [`go-substrate-gen`](https://github.com/Aphoh/go-substrate-gen) ⭐ 7 | 🐛 3 | 🌐 Go | 📅 2023-08-30 - Generate Go (de)serialization/client code from Substrate metadata.
@@ -164,12 +164,12 @@ maintained by [Parity Technologies](https://www.parity.io/). Source code availab
 * [Jupiter](https://github.com/patractlabs/jupiter) ⭐ 56 | 🐛 1 | 🌐 Rust | 📅 2022-05-01 - Testnet for smart contracts written for the FRAME Contracts pallet and ink!.
 * [TxWrapper](https://github.com/paritytech/txwrapper) ⚠️ Archived - Helpful library for offline transaction creation.
 * [Hydra](https://github.com/Joystream/hydra) ⭐ 50 | 🐛 83 | 🌐 TypeScript | 📅 2024-03-19 - A GraphQL framework for Substrate nodes.
-* [Nova Polkadot Utils](https://github.com/nova-wallet/nova-utils) ⭐ 46 | 🐛 48 | 🌐 Python | 📅 2026-12-01 - Contains static info & metadata to support client apps in Polkadot ecosystem to map it to various netowrks.
+* [Nova Polkadot Utils](https://github.com/nova-wallet/nova-utils) ⭐ 46 | 🐛 50 | 🌐 Python | 📅 2026-12-02 - Contains static info & metadata to support client apps in Polkadot ecosystem to map it to various netowrks.
 * [Polkadot PANIC](https://github.com/SimplyVC/panic_polkadot) ⭐ 36 | 🐛 18 | 🌐 Python | 📅 2023-03-05 - Monitoring and alerting solution for Polkadot nodes by Simply VC, compatible with many Substrate chains.
 * [Halva](https://github.com/halva-suite/halva) ⭐ 35 | 🐛 17 | 🌐 TypeScript | 📅 2022-12-30 - A toolchain for improving the experience of developing on Substrate.
 * [Substrate Graph](https://github.com/playzero/substrate-graph) ⭐ 33 | 🐛 10 | 🌐 Elixir | 📅 2023-01-07 - GraphQL indexer for Substrate-based chains.
 * [`substrate-js-utils`](https://github.com/shawntabrizi/substrate-js-utilities) ⭐ 31 | 🐛 0 | 🌐 JavaScript | 📅 2026-03-26 - A set of useful JavaScript utilities for Substrate that uses the Polkadot{JS} API; Also [deployed as a website](https://www.shawntabrizi.com/substrate-js-utilities/).
-* [`polkadot-scripts`](https://github.com/paritytech/polkadot-scripts) ⭐ 27 | 🐛 9 | 🌐 TypeScript | 📅 2026-11-30 - A collection of scripts Parity uses to diagnose Polkadot/Kusama.
+* [`polkadot-scripts`](https://github.com/paritytech/polkadot-scripts) ⭐ 27 | 🐛 10 | 🌐 TypeScript | 📅 2026-12-03 - A collection of scripts Parity uses to diagnose Polkadot/Kusama.
 * [`subsee`](https://github.com/ascjones/subsee) ⚠️ Archived - CLI to inspect metadata of a Substrate node as JSON.
 * [`polkadot-starship`](https://github.com/koute/polkadot-starship) ⭐ 23 | 🐛 0 | 🌐 Ruby | 📅 2024-03-06 - Another tool to launch a local Polkadot test network, with emphasis on the ability to run big testnets.
 * [`srtool-cli`](https://github.com/chevdor/srtool-cli) ⭐ 23 | 🐛 11 | 🌐 Rust | 📅 2025-02-27 - CLI frontend for the `srtool` Docker image.
@@ -231,7 +231,7 @@ maintained by [Parity Technologies](https://www.parity.io/). Source code availab
 * [Haskell](https://github.com/airalab/hs-web3/tree/master/src/Codec) ⭐ 199 | 🐛 9 | 🌐 Haskell | 📅 2026-10-23 - Maintained by [Robonomics Network](https://robonomics.network/).
 * [Go](https://github.com/itering/scale.go) ⭐ 69 | 🐛 7 | 🌐 Go | 📅 2026-09-11 - Maintained by [Itering](https://www.itering.com/).
 * [Java](https://github.com/emeraldpay/polkaj/tree/master/polkaj-scale) ⭐ 63 | 🐛 33 | 🌐 Java | 📅 2022-06-30 - Maintained by [Emerald](https://emerald.cash/).
-* [Python](https://github.com/polkascan/py-scale-codec) ⭐ 59 | 🐛 16 | 🌐 Python | 📅 2026-11-25 - Maintained by Polkascan Foundation.
+* [Python](https://github.com/polkascan/py-scale-codec) ⭐ 59 | 🐛 17 | 🌐 Python | 📅 2026-11-25 - Maintained by Polkascan Foundation.
 * [AssemblyScript](https://github.com/LimeChain/as-scale-codec) ⭐ 20 | 🐛 5 | 🌐 TypeScript | 📅 2023-07-12 - Maintained by LimeChain.
 * [Ruby](https://github.com/itering/scale.rb) ⚠️ Archived - Maintained by Itering.
 * [C](https://github.com/MatthewDarnell/cScale) ⭐ 10 | 🐛 0 | 🌐 C | 📅 2022-02-16 - Maintained by Matthew Darnell.
@@ -245,4 +245,4 @@ maintained by [Parity Technologies](https://www.parity.io/). Source code availab
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-03._
